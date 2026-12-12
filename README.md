@@ -57,7 +57,7 @@ The portfolio is an interactive WebGL page with project demos, a skills system, 
 
 <div align="center">
 
-### [→ Open bidishaa07.github.io/WebGL-Portfolio](https://bidishaa07.github.io/WebGL-Portfolio/)
+### [→ Open bidishaa07.github.io/WebGL-Portfolio](https://webgl-portfolio.bidtz2007.workers.dev/)
 
 </div>
 
