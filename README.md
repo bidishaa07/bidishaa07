@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bidishaa07/WebGL-Portfolio/main/images/bidisha-portrait.jpg" width="140" alt="Bidisha Dey" />
+<img src="./assets/bidisha-portrait-circle.png" width="140" alt="Bidisha Dey" />
 
-# BIDISHA DEY
+<img src="./assets/bidisha-logo.svg" width="240" alt="Bidisha." />
 
 ### Building thoughtful interfaces, applied AI systems, and creative technology.
 
