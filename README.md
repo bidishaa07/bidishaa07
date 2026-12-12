@@ -13,7 +13,7 @@
 
 <a href="https://github.com/bidishaa07?tab=repositories">Projects</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/bidisha-dey-b993971b0/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://bidishaa07.github.io/WebGL-Portfolio/resume.html">Resume</a>
+<a href="https://webgl-portfolio.bidtz2007.workers.dev/resume">Resume</a>
 
 </div>
 
@@ -67,7 +67,7 @@ If you’re working on something ambitious in AI, full-stack engineering, or cre
 
 - [GitHub](https://github.com/bidishaa07)
 - [LinkedIn](https://www.linkedin.com/in/bidisha-dey-b993971b0/)
-- [Portfolio](https://bidishaa07.github.io/WebGL-Portfolio/)
+- [Portfolio](https://webgl-portfolio.bidtz2007.workers.dev/)
 
 <br />
 
